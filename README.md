@@ -20,7 +20,7 @@ The order of scripts is:
 
 06: wintering_latitudes.R (Fig 2a)
 
-07: winteirng_area_and_exploration.R
+07: wintering_area_and_exploration.R
 
 08: return_to_site.R (Fig 2b)
 
