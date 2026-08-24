@@ -3,10 +3,15 @@
 This repo contains all scripts associated with the manuscript titled "Experience, site fidelity and energetic consequences of wintering decisions in white storks".
 All original data were downloaded from MoveApps. We chose studies titled: 
 LifeTrack White Stork Oberschwaben
+
 LifeTrack White Stork Rheinland-Pfalz
+
 LifeTrack White Stork SW Germany
+
 LifeTrack White Stork SW Germany CASCB
+
 LifeTrack White Stork Vorarlberg
+
 
 Then we filtered for individuals that were atleast 2 years of age as of September 2024.
 
