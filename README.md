@@ -8,22 +8,25 @@ Then we filtered for individuals that were atleast 2 years of age as of Septembe
 
 The order of scripts is:
 
-01: HMM_and_defining_wintering.R
+01_HMM_and_defining_wintering
 
-02: dBBMM_UDs_and_landcover.R
+02_basic_wintering_info
 
-03: compiling_revisit_dataset.R
+03_distance_between_sites (model for distance between consecutive wintering sites)
 
-04: distance_between_sites.R
+04_compiling_revisit_dataset
 
-05: basic_wintering_info.R
+05_dBBMM_UDs_and_landcover
 
-06: wintering_latitudes.R (Fig 2a)
+06_wintering_latitudes (models for migration distance, and homoscedastic-heteroscedastic models for wintering latitude, anova)
 
-07: wintering_area_and_exploration.R
+07_return_to_site (models for odds of returning to any familiar site, and odds of returning to familiar stopovers over wintering sites) 
 
-08: return_to_site.R (Fig 2b)
+08_wintering_area_and_exploration (models for wintering area, and total distance travelled during winter)
 
-09: revisiting_locations.R (Fig 3a and 3b)
+09_revisiting_locations (model for odds of revisiting familiar locations)
 
-10: energetics.R (Fig 4a and 4b)
+10_energetics (models for wintering ODBA, and wintering site reuse-energy expenditure)
+
+11_model_tables_and_plots (script to generate all tables and plots)
+
